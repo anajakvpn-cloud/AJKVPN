@@ -180,7 +180,7 @@ window.addEventListener("load",ready);setTimeout(wake,5000);
 </div>
 <script>
 // Set your real store links here
-var LINKS={playstore:"#",ipa:"#",windows:"#"}; // ipa: direct link to your AJKVPN .ipa file
+var LINKS={playstore:"#",ipa:"https://github.com/anajakvpn-cloud/AJKVPN/releases/latest/download/ANAJAK-VPN-Notfy.ipa",windows:"https://github.com/anajakvpn-cloud/AJKVPN/releases/latest/download/AJKVPN_Windows10-11.zip"}; // ipa: direct link to your AJKVPN .ipa file
 document.querySelectorAll("[data-store]").forEach(function(a){a.href=LINKS[a.dataset.store]||"#"});
 document.getElementById("y").textContent=new Date().getFullYear();
 var io=new IntersectionObserver(function(e){e.forEach(function(x){x.target.classList.toggle("in",x.isIntersecting)})},{threshold:.15});
