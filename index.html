@@ -153,7 +153,8 @@ window.addEventListener("load",ready);setTimeout(wake,5000);
 <div class="stores" id="get">
 <a class="st" href="#" data-store="playstore"><i class="fa-brands fa-google-play" style="color:#22c3a6"></i><span><small>GET IT ON</small><b>Google Play</b></span></a>
 <a class="st" href="#" data-store="ipa" download><i class="fa-brands fa-apple"></i><span><small>iOS · Download</small><b>IPA File</b></span></a>
-<a class="st" href="#" data-store="windows"><i class="fa-brands fa-windows" style="color:#22a7f0"></i><span><small>Download for</small><b>Windows</b></span></a>
+<a class="st" href="#" data-store="windows" download><i class="fa-brands fa-windows" style="color:#22a7f0"></i><span><small>Download for</small><b>Windows 10 / 11</b></span></a>
+<a class="st" href="#" data-store="windows8" download><i class="fa-brands fa-windows" style="color:#7c8cff"></i><span><small>Download for</small><b>Windows 7 / 8</b></span></a>
 </div>
 </div>
 
@@ -175,12 +176,14 @@ window.addEventListener("load",ready);setTimeout(wake,5000);
 
 <section class="proto rv"><h2>Supported protocols</h2><p>Pick the connection type that works best on your network.</p><div class="pl"><div class="pc"><i class="fa-solid fa-plug"></i>WS</div><div class="pc"><i class="fa-solid fa-globe"></i>XHTTP</div><div class="pc"><i class="fa-solid fa-server"></i>DNS</div><div class="pc"><i class="fa-solid fa-network-wired"></i>DNS2</div><div class="pc"><i class="fa-solid fa-shield-halved"></i>SOCKS5</div></div></section>
 
-<section class="cta rv"><h2>Ready to connect?</h2><p>Free on Android, iOS and Windows.</p><a href="#get">Download AJK VPN</a></section>
+<section class="cta rv"><h2>Ready to connect?</h2><p>Free on Android, iOS and Windows (10 / 11 and 7 / 8 / 8.1).</p><a href="#get">Download AJK VPN</a></section>
 <footer>© <span id="y"></span> AJK VPN · All rights reserved</footer>
 </div>
 <script>
 // Set your real store links here
-var LINKS={playstore:"#",ipa:"https://github.com/anajakvpn-cloud/AJKVPN/releases/latest/download/ANAJAK-VPN-Notfy.ipa",windows:"https://github.com/anajakvpn-cloud/AJKVPN/releases/latest/download/AJKVPN_Windows10-11.zip"}; // ipa: direct link to your AJKVPN .ipa file
+// Files of the latest GitHub Release (github.com/anajakvpn-cloud/AJKVPN/releases): keep these asset names in every release
+var REL="https://github.com/anajakvpn-cloud/AJKVPN/releases/latest/download/";
+var LINKS={playstore:"#",ipa:REL+"ANAJAK-VPN-Lighter.ipa",windows:REL+"AJKVPN-win10-11.zip",windows8:REL+"AJKVPN-win8.zip"};
 document.querySelectorAll("[data-store]").forEach(function(a){a.href=LINKS[a.dataset.store]||"#"});
 document.getElementById("y").textContent=new Date().getFullYear();
 var io=new IntersectionObserver(function(e){e.forEach(function(x){x.target.classList.toggle("in",x.isIntersecting)})},{threshold:.15});
