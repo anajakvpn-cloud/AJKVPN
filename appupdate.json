@@ -1,1 +1,9 @@
 
+{
+  "versionCode": 11,
+  "version": "1.3.3",
+  "title": "AJK VPN 1.3.2",
+  "description": "• Scan QR code to import a server\n• Share a server as a QR code\n• Update the app inside the app",
+  "url": "https://github.com/anajakvpn-cloud/AJKVPN/releases/latest/download/AJKVPN.apk",
+  "force": false
+}
