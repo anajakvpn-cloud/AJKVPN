@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "version": "1.3.3",
-  "title": "AJK VPN 1.3.3",
-  "description": "• ADD KH LANGUAGE\n• PING CHECK\n• UI HWID",
+  "versionCode": 13,
+  "version": "1.4.6",
+  "title": "AJK VPN 1.4.6",
+  "description": "• ADD Congestion Control BBR BBRV2 BBR3 CUBIC\n• Increase Speed\n• Fast Low ms",
   "url": "https://raw.githubusercontent.com/anajakvpn-cloud/AJKVPN/main/AJKVPN.apk",
   "force": false
 }
