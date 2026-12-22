@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "version": "1.4.6",
-  "title": "AJK VPN 1.4.6",
-  "description": "• ADD Congestion Control BBR BBRV2 BBR3 CUBIC\n• Increase Speed\n• Fast Low ms",
+  "versionCode": 44,
+  "version": "1.4.23",
+  "title": "AJK VPN 1.4.23",
+  "description": "• ADD THEME\n• FIX MTU",
   "url": "https://raw.githubusercontent.com/anajakvpn-cloud/AJKVPN/main/AJKVPN.apk",
   "force": false
 }
